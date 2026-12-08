@@ -8,6 +8,9 @@ Deterministic, stdlib only, no network, no input files.
 import os
 import sys
 
+# The joke: self-deprecating and instantly relatable — everyone has been
+# confronted by their own screen-time report, and the punchline lands
+# because the AI does nothing at all. One line, no setup needed.
 JOKE = "I asked ChatGPT to roast me, and it just showed me my screen time."
 
 OUTPUT_PATH = "/output/entry.txt"
